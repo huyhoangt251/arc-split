@@ -16,7 +16,7 @@ Prerequisites: [Bun](https://bun.sh).
 ```bash
 bun install
 bun run dev      # start the app on port 5173
-bun run build    # production build
+bunx vite build  # production build (output in dist/)
 bun run check    # lint and typecheck
 bun run contracts:build   # compile the Solidity contract
 ```
